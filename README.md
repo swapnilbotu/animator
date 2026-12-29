@@ -2,7 +2,7 @@
 
 Animator is a browser-based drawing tool I built for CS 47A at UC Berkeley. You write code to describe a drawing and watch it appear on the canvas.
 
-[Try Animator](https://swapnilbotu.github.io/animator/)
+[Try Animator](https://animator.swapnilbotu.com)
 
 Start with an example drawing or write your own. Use the shape slider to change the drawing and the speed slider to control playback.
 
