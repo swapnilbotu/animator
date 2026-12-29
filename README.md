@@ -1,6 +1,6 @@
 # Animator
 
-Animator is a browser-based drawing tool I built for CS 47A at UC Berkeley. You write code to describe a drawing and watch it appear on the canvas.
+Animator is a browser-based drawing tool I built for CS 61A at UC Berkeley. You write code to describe a drawing and watch it appear on the canvas.
 
 [Try Animator](https://animator.swapnilbotu.com)
 
